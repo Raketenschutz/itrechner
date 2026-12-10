@@ -9,7 +9,7 @@ def test_ganze_sekunden():
 def test_aufgerundet():
     assert uebertragung(80, 81, 1) == 8
 
-def text_maximum_overhead():
+def test_maximum_overhead():
     assert uebertragung(50, 10, 99) == 4000
 
 def test_weniger_als_sekunde():
