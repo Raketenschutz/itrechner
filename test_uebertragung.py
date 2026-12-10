@@ -22,11 +22,11 @@ def test_leere_datei():
 def test_neg_dateigroesse():
     assert uebertragungsdauer_s(-100, 100, 10) == -1
 
-def test_neg_bandbreite():
-    assert uebertragungsdauer_s(6, -10, 10) == -1
+def test_null_bandbreite():
+    assert uebertragungsdauer_s(6, 0, 10) == -1
 
 def test_neg_overhead():
-    assert uebertragungsdauer_s(10, 100, -10) == -1
+    assert uebertragungsdauer_s(10, 100, -1) == -1
 
 def test_ueberschreitung_overhead():
-    assert uebertragungsdauer_s(6, 100, 105) == -1
+    assert uebertragungsdauer_s(6, 100, 100) == -1
